@@ -1,0 +1,18 @@
+[package]
+name = "jsmn-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of zserge's jsmn tokenizer"
+license = "MIT"
+publish = false
+
+[lib]
+name = "jsmn_rs"
+path = "src/lib.rs"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
