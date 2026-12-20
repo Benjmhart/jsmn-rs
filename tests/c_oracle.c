@@ -55,6 +55,7 @@ int main(int argc, char **argv) {
     int count_only;
     unsigned int token_capacity;
     if (argc != 3) return 2;
+    setvbuf(stdout, NULL, _IOLBF, 0);
     incremental = strcmp(argv[1], "incremental") == 0;
     count_only = strcmp(argv[1], "count") == 0;
     if (!incremental && !count_only && strcmp(argv[1], "parse") != 0) return 2;
